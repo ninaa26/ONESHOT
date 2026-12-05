@@ -1,0 +1,18 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "web",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8010", "--directory", "web"],
+      "port": 8010,
+      "autoPort": false
+    },
+    {
+      "name": "sim-backend",
+      "runtimeExecutable": "uv",
+      "runtimeArgs": ["run", "python", "-m", "sailbench.sim.web_runner", "--config", "basic_sailbot.yaml", "--fps", "60"],
+      "port": 8765
+    }
+  ]
+}
